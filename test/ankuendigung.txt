@@ -1,5 +1,5 @@
-fassung=3.187
-url=https://github.com/Hustle-Bot/updates/releases/download/v3.187/hustle-bot.jar
-sha256=5dd6c60cf7fb2f96cd15e9b0bccb99f0708b92f63c055c1dde54285126861bb3
+fassung=3.189
+url=https://github.com/Hustle-Bot/updates/releases/download/v3.189/hustle-bot.jar
+sha256=8c4e2cbf8b474c69c8b8f7d0529215090e0a09f6ca71246971d1c93194818f72
 dringend=ja
 stufe=100
